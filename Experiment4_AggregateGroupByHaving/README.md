@@ -141,7 +141,7 @@ HAVING condition;
 ```
 
 **Output:**
-
+nnn
 ![Output9](output.png)
 
 **Question 10**
