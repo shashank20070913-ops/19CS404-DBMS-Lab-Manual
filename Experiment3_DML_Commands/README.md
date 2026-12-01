@@ -48,122 +48,116 @@ SELECT column1, column2 FROM table_name WHERE condition;
 **Question 1**
 --
 -- Paste Question 1 here
+<img width="1197" height="551" alt="image" src="https://github.com/user-attachments/assets/f1072c57-ce01-4880-8037-5cb6f58d132f" />
 
-```sql
--- Paste your SQL code below for Question 1
-```
+<img width="485" height="126" alt="image" src="https://github.com/user-attachments/assets/73126723-fedd-4c6a-8b90-5f61ad5f2408" />
 
 **Output:**
 
-![Output1](output.png)
+<img width="1225" height="597" alt="image" src="https://github.com/user-attachments/assets/93d58e3f-1194-459d-85c6-39028375d74b" />
+
 
 **Question 2**
----
--- Paste Question 2 here
+<img width="1082" height="361" alt="image" src="https://github.com/user-attachments/assets/f23329ca-7c60-432e-ba49-ae8db5ff8a21" />
+<img width="425" height="237" alt="image" src="https://github.com/user-attachments/assets/34e6543b-787a-47f2-847b-687086047c7c" />
 
-```sql
--- Paste your SQL code below for Question 2
-```
+
 
 **Output:**
 
-![Output2](output.png)
+<img width="1226" height="402" alt="image" src="https://github.com/user-attachments/assets/160933f2-ca51-4a63-ae2c-79f1258a9aea" />
+
 
 **Question 3**
 ---
 -- Paste Question 3 here
 
-```sql
--- Paste your SQL code below for Question 3
-```
+<img width="1070" height="336" alt="image" src="https://github.com/user-attachments/assets/e093f26b-301b-4078-9939-c91c5d39e37b" />
+<img width="442" height="200" alt="image" src="https://github.com/user-attachments/assets/fd9132c4-3973-4240-965a-4f65188f1d2d" />
+
 
 **Output:**
 
-![Output3](output.png)
+<img width="1273" height="413" alt="image" src="https://github.com/user-attachments/assets/6a7a6e91-81a9-48a7-9077-d12d5ba7fd90" />
+
 
 **Question 4**
 ---
 -- Paste Question 4 here
+<img width="1282" height="632" alt="image" src="https://github.com/user-attachments/assets/f777b12b-0f94-421e-a7e6-3151933ea124" />
+<img width="601" height="292" alt="image" src="https://github.com/user-attachments/assets/ff01092a-6b11-44dd-915e-87c52547ae10" />
 
-```sql
--- Paste your SQL code below for Question 4
-```
 
 **Output:**
+<img width="1247" height="467" alt="image" src="https://github.com/user-attachments/assets/68020023-88e3-4b4a-998b-1b47d123f0c2" />
 
-![Output4](output.png)
 
 **Question 5**
----
--- Paste Question 5 here
+<img width="1057" height="556" alt="image" src="https://github.com/user-attachments/assets/8b908e4e-2cec-4a56-ad57-56968eb987c4" />
+<img width="506" height="127" alt="image" src="https://github.com/user-attachments/assets/cb8ab142-ef4d-4e6b-9211-7eba66669409" />
 
-```sql
--- Paste your SQL code below for Question 5
-```
 
 **Output:**
+<img width="1322" height="407" alt="image" src="https://github.com/user-attachments/assets/7e286a26-f317-4492-94b0-2ef9453be0bf" />
 
-![Output5](output.png)
 
 **Question 6**
----
--- Paste Question 6 here
+<img width="1225" height="676" alt="image" src="https://github.com/user-attachments/assets/a2e7f803-2806-4634-9c83-2f10215e8798" />
+<img width="360" height="121" alt="image" src="https://github.com/user-attachments/assets/23756295-20dc-48be-b865-65fc695b2218" />
 
-```sql
--- Paste your SQL code below for Question 6
-```
 
-**Output:**
 
-![Output6](output.png)
+<img width="1262" height="545" alt="image" src="https://github.com/user-attachments/assets/dbc9a7ee-3c49-4542-b850-063ce6158b49" />
+
 
 **Question 7**
 ---
 -- Paste Question 7 here
 
-```sql
--- Paste your SQL code below for Question 7
-```
+<img width="1310" height="702" alt="image" src="https://github.com/user-attachments/assets/3471e36a-7f5a-47ea-96cf-c9fb3b39c0de" />
+<img width="412" height="112" alt="image" src="https://github.com/user-attachments/assets/d6a34c1a-6a93-4be0-8536-7b876ee7afd8" />
+
 
 **Output:**
 
-![Output7](output.png)
+<img width="1216" height="562" alt="image" src="https://github.com/user-attachments/assets/9a23c995-4057-4c72-badd-8259ad71aa5c" />
+
 
 **Question 8**
 ---
 -- Paste Question 8 here
 
-```sql
--- Paste your SQL code below for Question 8
-```
+<img width="1227" height="600" alt="image" src="https://github.com/user-attachments/assets/9f0efae7-edc8-46da-996f-25e9038479fa" />
+
+<img width="502" height="247" alt="image" src="https://github.com/user-attachments/assets/a143adf2-4496-44f4-a131-9a4d55657f1c" />
 
 **Output:**
+<img width="1200" height="525" alt="image" src="https://github.com/user-attachments/assets/1e347f7a-9c38-421b-816d-4b72c28078d0" />
 
-![Output8](output.png)
 
 **Question 9**
 ---
 -- Paste Question 9 here
 
-```sql
--- Paste your SQL code below for Question 9
-```
+<img width="1250" height="627" alt="image" src="https://github.com/user-attachments/assets/c66049f9-50a7-4a0a-b48c-79e5eccd8f15" />
+
+<img width="620" height="187" alt="image" src="https://github.com/user-attachments/assets/c66cfc7e-23d4-482b-9730-0059603f479a" />
 
 **Output:**
+<img width="1242" height="452" alt="image" src="https://github.com/user-attachments/assets/dd82d06c-5c78-428e-906e-e94a549269fc" />
 
-![Output9](output.png)
 
 **Question 10**
 ---
 -- Paste Question 10 here
+<img width="1240" height="166" alt="image" src="https://github.com/user-attachments/assets/3bfe9c2e-0f4a-4128-8f2d-a726ba86891f" />
+<img width="465" height="132" alt="image" src="https://github.com/user-attachments/assets/8f0045a6-0769-4c11-aec0-eb3dc04d75cc" />
 
-```sql
--- Paste your SQL code below for Question 10
-```
 
+`
 **Output:**
 
-![Output10](output.png)
+<img width="1213" height="435" alt="image" src="https://github.com/user-attachments/assets/1033e78e-e481-44c7-8d15-f662a0f364a0" />
 
 ## RESULT
 Thus, the SQL queries to implement DML commands have been executed successfully.
